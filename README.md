@@ -48,3 +48,17 @@ Aarav Chouksey, Ankur Beohar, Devansh Joshi and Divyarth Jain, Department of ECE
 This repository preserves the history of the [original collaborative project](https://github.com/divyarthjain/split-load-cmfb-ota). All four authors retain credit for the study.
 
 No licence has been chosen yet, so all rights are reserved.
+
+## Project pictures
+
+![Project view](docs/showcase/project-view.png)
+
+Archived common-mode release transients for original and revised sizing. Schematic-level simulation, not measured silicon.
+
+![Conductance sensitivity](docs/showcase/conductance-sensitivity.png)
+
+Open-loop and loop gain versus scaled output-conductance model terms, showing sensitivity to model choice. Source: results/data/nominal.json to nominal; results/data/sensitivity.csv gds variants; fields A0 and T0. Original authors: Aarav Chouksey, Ankur Beohar, Devansh Joshi and Divyarth Jain.
+
+![Loop margin spread](docs/showcase/loop-margin-spread.png)
+
+Phase margins for the common-mode and differential loops across all 45 saved revised corners. Source: results/data/pvt.csv to PM_cm and PM, grouped by corner. Each group covers three supplies × three temperatures. All four original authors retain credit.
